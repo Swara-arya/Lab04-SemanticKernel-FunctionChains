@@ -1,0 +1,29 @@
+
+========================================
+       STUDENT PERFORMANCE REPORT
+========================================
+
+Total Students: 5
+
+Class Average Percentage: 72.6%
+
+Highest Performer:
+Name: Riya
+Percentage: 95.0%
+
+Lowest Performer:
+Name: Karan
+Percentage: 40.0%
+
+PERFORMANCE CATEGORY SUMMARY
+----------------------------------------
+Excellent: 2 students
+Good: 1 students
+Average: 1 students
+Needs Improvement: 1 students
+
+STUDENTS NEEDING IMPROVEMENT
+----------------------------------------
+- Karan
+
+========================================
